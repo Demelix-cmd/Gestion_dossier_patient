@@ -1,2 +1,5 @@
-# Gestion_dossier_patient
-une application web qui permet de gerer les dossiers des patients et qui peuvent etre utilisees par des centres de sante , medcins et hopitaux etc ...
+# Dossier Patient Numérique
+
+## Description
+
+Le **Dossier Patient Numérique** est une application web complète développée en PHP et MySQL, spécialement conçue pour les communautés francophones du Sénégal. Cette application permet aux utilisateurs de gérer leurs documents médicaux et leurs maladies chroniques de manière sécurisée et organisée.
